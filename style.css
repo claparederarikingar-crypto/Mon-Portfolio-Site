@@ -1,0 +1,319 @@
+/* Réinitialisation */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 300px;
+    font-size: 16px;
+}
+body{
+    width: 100%;
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+    background-color: #f8fafc;
+}
+main{
+    width: 100%;
+    min-width: 0;
+}
+section{
+    width: 100%;
+    min-width: 0;
+}
+/* Navigation */
+header{
+    width: 100%;
+    background-color: #d8d3cc;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 35px 0;
+}
+#listeNavigation{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+#listeNavigation li a{
+    background-color: #f8fafc;
+    padding: 10px;
+    color: #1f2937;
+    text-decoration: none;
+    border-radius: 5px;
+}
+#listeNavigation li a:hover{
+    background-color:rgb(187, 176, 176);
+    color: #f8fafc;
+    box-shadow: 10px 10px 25px rgba(187, 176, 176, 0.675);
+}
+/* Accueil */
+#motDeBienvenue{
+    margin: 100px 0;
+    text-align: center;
+    font-size: 3.3em;
+    font-weight: bold;
+    text-decoration: underline;
+}
+img{
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    display: block;
+    background: linear-gradient(130deg,rgba(128, 128, 226,0.5) 0%,rgba(240, 186, 87,0.75) 100%);
+}
+#accueil h1{
+    margin: 20px 0;
+}
+#accueil #metier{
+    margin: 10px 0;
+    font-size: 1.3em;
+}
+#accueil article{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 30px 0;
+}
+#accueil article a{
+    border: #d8d3cc solid 1.3em;
+    text-decoration: none;
+    border-radius: 15px;
+    padding: 10px;
+    color: #1f2937;
+    font-size: 1.3em;
+}
+#accueil article a:hover{
+    background-color:rgb(187, 176, 176);
+    color: #f8fafc;
+    box-shadow: 10px 10px 25px rgba(187, 176, 176, 0.25);
+}
+/* A propos: Parcours et Formation */
+#apropos h2, #competences h2, #projets h2{
+    text-decoration: underline;
+    text-align: center;
+    margin: 100px 0;
+    font-weight: bold;
+    font-size: 1.9em;
+}
+.contenumonParcours{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+    minmax(min(100%, 280px), 1fr));
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+.contenumonParcours div{
+    border: #d8d3cc solid 1.3em;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    font-size: 1.3em;
+}
+.contenumonParcours div:hover{
+    background-color:rgb(187, 176, 176);
+    color: #f8fafc;
+    box-shadow: 10px 10px 25px rgba(187, 176, 176, 0.25);
+}
+.contenumonParcours #bac{
+    grid-column: 1 / -1;
+    justify-content: space-around;
+}
+/* Mes compétences */
+.contenusavoirFaire{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.articlesavoirFaire h3{
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+/* Mes projets */
+.contenuRealisation{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.articleRealisation h3{
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+p, h1, h2, h3, a {
+    overflow-wrap: break-word;
+}
+/* Mon pied de page */
+footer{
+    width: 100%;
+    margin-top: 100px;
+    padding: 5px 10px;
+    background-color: #d8d3cc;
+    text-align: center;
+}
+footer p{
+    padding: 5px;
+}
+footer a{
+    text-decoration: none;
+    color: #1f2937;
+    background-color: #f8fafc;
+    border-radius: 5px;
+    padding: 3px;
+}
+footer a:hover{
+    background-color:rgb(187, 176, 176);
+    color: #f8fafc;
+    box-shadow: 10px 10px 25px rgba(187, 176, 176, 0.675);
+}
+
+/* Responsivité */
+/*Pour les écrans dont la largeur est inférieure ou égale à 600px:
+tous les Smartphones*/
+@media (max-width: 600px) {
+    /* navigation    */
+    header{
+        padding: 30px 5px;
+    }
+    #listeNavigation{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    #listeNavigation li a{
+        max-width: 150px;
+        width: 100%;
+        font-size: 1.3em;
+    }
+    /* Accueil */
+    img{
+        margin: auto;
+    }
+    #motDeBienvenue{
+        font-size: 2.3em;
+    }
+    #accueil h1{
+        font-size: 1.75rem;
+    }
+    #accueil #metier{
+        font-size: 1.2em;
+    }
+    #accueil article{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    }
+    /* A propos: Parcours et Formation */
+    .contenumonParcours{
+        width: 95%;    
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+    .contenumonParcours #bac{
+        grid-column: auto;
+    }
+    /* Mes compétences, Mes projets */
+    .contenuPresentation, .contenusavoirFaire, .contenuRealisation{
+        width: 95%;
+        margin: auto;
+    }
+    .contenusavoirFaire .articlesavoirFaire p, .contenuRealisation .articleRealisation p{
+        line-height: 1.6;
+    }
+    /* Mon pied de page */
+    footer a{
+        display: inline-block;
+        margin: 5px;
+    }
+
+}
+/* Pour tous les écrans dont la largeur est comprise entre 600px et 1023px:
+Toutes les tablettes */
+@media (min-width: 601px) and (max-width: 1500px) {
+    body{
+        font-size: 19px;
+        line-height: 1.6;
+    }
+    /* Navigation */
+    header{
+        padding: 60px 5px;
+    }
+    #listeNavigation{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 50px;
+    }
+    #listeNavigation li a{
+        font-size: 1.8rem;
+        padding: 12px;
+    }
+    /* Accueil */
+    #motDeBienvenue{
+        font-size: 3rem;
+        margin: 60px 0;
+    }
+    #accueil h1{
+        font-size: 2.2rem;
+        margin: 25px 0;
+    }
+    #apropos h2, #competences h2, #projets h2{
+        font-size: 2.3rem;
+    }
+    #accueil #metier{
+        font-size: 1.6rem;
+        margin: 20px 0;
+    }
+    #accueil article{
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 35px 0;
+    }
+    #accueil article a{
+        font-size: 1.6rem;
+        border-width: 4px;
+        padding: 12px;
+    }
+    /* A propos: Parcours et Formation */
+    .contenumonParcours{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 95%;
+        gap: 30px;
+    }
+    .contenumonParcours div{
+        font-size: 1.6rem;
+        padding: 15px;
+        line-height: 1.6;
+    }
+    /* Compétences et projet */
+    .contenusavoirFaire, .contenuRealisation{
+        width: 95%;
+        margin: auto;
+        gap: 35%;
+    }
+    .articlesavoirFaire h3, .articleRealisation h3{
+        font-size: 1.9rem;
+        margin-bottom: 15px;
+    }
+    .articlesavoirFaire p, .articleRealisation p{
+        font-size: 1.6rem;
+        line-height: 1.7;
+    }
+    /* Especament des sections */
+    #apropos h2, #competences h2, #projets h2{
+        margin: 60px 0;
+    }
+    /* Pied de page */
+    footer{
+        font-size: 1.6rem;
+        padding: 20px 10px;
+        line-height: 1.8;
+    }
+    
+}
